@@ -1,0 +1,21 @@
+name: Vibe2A Website Grade
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  vibe2a-grade:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Grade live URL with Vibe2A
+        id: vibe2a
+        uses: Trifused/vibe2a@v1
+        with:
+          url: "https://your-preview-or-production-url.com"
+          fail-under: "80"
+          api-key: ${{ secrets.VIBE2A_API_KEY }}
