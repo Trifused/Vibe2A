@@ -11,6 +11,7 @@ The grading service itself runs at vibe2a.com.
 |---|---|
 | Website and free grader | https://vibe2a.com |
 | Grading standard (every check and point) | https://github.com/Trifused/vibe2a-grading-standard |
+| Grading rubric (one table, with what each check is worth) | https://github.com/Trifused/vibe2a-grading-standard/blob/main/RUBRIC.md |
 | Claude Code plugin (`/vibe2a`) | https://github.com/Trifused/vibe2a-claude |
 | OpenAI Codex plugin (`$vibe2a`) | https://github.com/Trifused/vibe2a-codex |
 | npm package | https://www.npmjs.com/package/vibe2a |
